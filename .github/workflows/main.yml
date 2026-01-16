@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Automation Blueprint 2026</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap');
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #020617; color: #f8fafc; }
+        .glass { background: rgba(255, 255, 255, 0.02); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.05); }
+        .gradient-text { background: linear-gradient(90deg, #6366f1, #a855f7); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .glow { box-shadow: 0 0 30px rgba(99, 102, 241, 0.3); }
+        #modal { display: none; }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Nav -->
+    <nav class="p-6 flex justify-between items-center max-w-7xl mx-auto">
+        <div class="text-2xl font-extrabold tracking-tighter italic">AI<span class="gradient-text">STRATEGY</span></div>
+        <button onclick="openModal()" class="bg-white text-black px-6 py-2 rounded-full font-bold text-sm hover:bg-indigo-500 hover:text-white transition-all">GET FREE AUDIT</button>
+    </nav>
+
+    <!-- Hero -->
+    <section class="py-20 px-6 text-center max-w-4xl mx-auto">
+        <div class="mb-6 inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-xs font-bold uppercase tracking-widest">
+            <span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-indigo-400 opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-indigo-500"></span></span>
+            New for 2026
+        </div>
+        <h1 class="text-5xl md:text-7xl font-extrabold mb-6 leading-tight">Build Your Business on <br><span class="gradient-text text-glow">Autopilot.</span></h1>
+        <p class="text-slate-400 text-lg md:text-xl mb-10 max-w-2xl mx-auto">
+            I automated 80% of my client acquisition using AI agents. Watch my workflow below before you start your own trial.
+        </p>
+
+        <!-- Video/Bridge Placeholder -->
+        <div class="relative glass rounded-3xl overflow-hidden aspect-video group cursor-pointer border border-white/10 glow" onclick="alert('Embed your YouTube/Vimeo video ID here')">
+            <div class="absolute inset-0 flex items-center justify-center z-10">
+                <div class="w-16 h-16 bg-white text-black rounded-full flex items-center justify-center hover:scale-110 transition-transform">
+                    <i class="fas fa-play ml-1"></i>
+                </div>
+            </div>
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+            <div class="absolute bottom-6 left-6 text-left">
+                <p class="text-xs font-bold text-indigo-400 uppercase tracking-widest mb-1">Case Study</p>
+                <h3 class="text-xl font-bold">Zero to $1k/mo Recurring in 30 Days</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="pb-20 px-6 text-center">
+        <div class="max-w-xl mx-auto glass p-8 rounded-3xl border border-indigo-500/20">
+            <h2 class="text-2xl font-bold mb-4">Start Your Automation Journey</h2>
+            <p class="text-slate-400 mb-8">Click below to get the tool used in this video + my custom prompt library for 2026.</p>
+            <a href="YOUR_AFFILIATE_LINK_HERE" class="inline-block w-full py-4 bg-indigo-600 rounded-2xl font-extrabold text-lg hover:bg-indigo-500 transition-all glow">
+                Claim Free Trial & Bonuses <i class="fas fa-chevron-right ml-2 text-sm"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Modal -->
+    <div id="modal" class="fixed inset-0 bg-black/90 z-[100] flex items-center justify-center p-6 backdrop-blur-sm">
+        <div class="glass w-full max-w-md p-8 rounded-3xl border border-white/10 relative">
+            <button onclick="closeModal()" class="absolute top-4 right-4 text-slate-500 hover:text-white"><i class="fas fa-times"></i></button>
+            <div class="text-center mb-8">
+                <h3 class="text-2xl font-extrabold mb-2">Download The Audit</h3>
+                <p class="text-slate-400">Where should I send your "2026 AI Agent Implementation Checklist"?</p>
+            </div>
+            <form class="space-y-4">
+                <input type="text" placeholder="First Name" class="w-full bg-white/5 border border-white/10 p-4 rounded-xl focus:outline-none focus:border-indigo-500 transition-all">
+                <input type="email" placeholder="Email Address" class="w-full bg-white/5 border border-white/10 p-4 rounded-xl focus:outline-none focus:border-indigo-500 transition-all">
+                <button type="submit" class="w-full py-4 bg-indigo-600 rounded-xl font-bold hover:bg-indigo-500 transition-all">Send to My Inbox</button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        function openModal() { document.getElementById('modal').style.display = 'flex'; }
+        function closeModal() { document.getElementById('modal').style.display = 'none'; }
+    </script>
+</body>
+</html>
+
+
